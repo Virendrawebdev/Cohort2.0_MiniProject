@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+   
+}
+main{
+    width: min(100%);
+   height: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows:repeat(3,1fr);
+    gap: 10px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.7s linear 0.2s;
+    grid-template-areas: "aside aside section section section"
+                         "aside aside section section section"
+                        "aside aside bottom-left bottom-center bottom-right";
+
+
+.aside{
+     background-image: url(https://images.pexels.com/photos/15094173/pexels-photo-15094173/free-photo-of-red-shelby-mustang-gt.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500);
+    grid-area: aside;
+    background-size: cover;
+    background-position: center;
+    border-radius: 25px;
+}
+.section{
+    background-image: url(https://www.shutterstock.com/image-photo/kolkata-west-bengal-india-july-600nw-2338354739.jpg);
+    grid-area: section;
+     background-size: cover;
+     background-position: center;
+    border-radius: 25px;
+}
+.bottom-left{
+  background-image: url(https://images.pexels.com/photos/33887724/pexels-photo-33887724/free-photo-of-two-stylish-sports-cars-parked-in-urban-setting.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500);
+    grid-area: bottom-left;
+     background-size: cover;
+     background-position: center;
+    border-radius: 25px;
+}
+.bottom-center{
+    background-image: url(https://images.pexels.com/photos/6729274/pexels-photo-6729274.jpeg);
+    grid-area: bottom-center;
+    background-size: cover;
+     background-position: center;
+    border-radius: 25px;
+}
+.bottom-right{
+   background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdeyoTAMJ5M7Bw1huGitS9VWiTO1mV6MApDp1VbtiwuxyzZH9PWV1jrB9f1v6_ZhlfQUQ&usqp=CAU);
+    grid-area: bottom-right;
+    background-size: cover;
+     background-position: center;
+    border-radius: 25px;
+}
+.aside:hover, .section:hover, .bottom-left:hover, .bottom-center:hover, .bottom-right:hover{
+    transform: scale(0.5);
+    box-shadow: 20px 20px 30px rgb(221, 8, 171);
+    
+}
+}
+
